@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Svanvord — Coming Soon</title>
-<meta name="description" content="Svanvord: an action RPG and novel series. Coming soon. Follow @svanvord on X for updates.">
+<meta name="description" content="Svanvord: an action RPG and novel series. Meet Liebe, a swan Echo and leader of the Hook and Lantern. Coming soon. Follow @svanvord on X for updates.">
 <meta name="theme-color" content="#07090d">
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Svanvord">
 <meta property="og:title" content="Svanvord — Coming Soon">
-<meta property="og:description" content="An action RPG and novel series. Coming soon. Follow @svanvord on X for updates.">
+<meta property="og:description" content="An action RPG and novel series. Meet Liebe, a swan Echo and leader of the Hook and Lantern. Coming soon. Follow @svanvord on X for updates.">
 <meta property="og:url" content="https://svanvord.com/">
 <meta property="og:image" content="https://svanvord.com/og_svanvord.jpg">
 <meta property="og:image:width" content="1200">
@@ -21,12 +21,12 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@svanvord">
 <meta name="twitter:title" content="Svanvord — Coming Soon">
-<meta name="twitter:description" content="An action RPG and novel series. Coming soon. Follow @svanvord on X for updates.">
+<meta name="twitter:description" content="An action RPG and novel series. Meet Liebe, a swan Echo and leader of the Hook and Lantern. Coming soon. Follow @svanvord on X for updates.">
 <meta name="twitter:image" content="https://svanvord.com/og_svanvord.jpg">
 <style>
-@font-face{font-family:'Cinzel';src:url('cinzel-600.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
-@font-face{font-family:'Cormorant Garamond';src:url('cormorant-garamond-500.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
-@font-face{font-family:'Cormorant Garamond';src:url('cormorant-garamond-500-italic.woff2') format('woff2');font-weight:500;font-style:italic;font-display:swap}
+@font-face{font-family:'Cinzel';src:url('/cinzel-600.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'Cormorant Garamond';src:url('/cormorant-garamond-500.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Cormorant Garamond';src:url('/cormorant-garamond-500-italic.woff2') format('woff2');font-weight:500;font-style:italic;font-display:swap}
 
 :root{
   --bg:#07090d;
@@ -35,94 +35,184 @@
   --gold:#c9a75c;
   --gold-bright:#ecd9a4;
   --line:rgba(201,167,92,.38);
+  --ice:#bfe3ea;
 }
 *{box-sizing:border-box}
 html,body{margin:0;padding:0}
 body{
   min-height:100vh;
   background:
-    radial-gradient(ellipse 70% 48% at 50% 18%, rgba(64,86,104,.28) 0%, rgba(64,86,104,0) 70%),
-    radial-gradient(ellipse 50% 30% at 50% 20%, rgba(201,167,92,.10) 0%, rgba(201,167,92,0) 70%),
+    radial-gradient(ellipse 60% 40% at 72% 22%, rgba(120,180,200,.16) 0%, rgba(120,180,200,0) 70%),
+    radial-gradient(ellipse 70% 48% at 40% 12%, rgba(64,86,104,.26) 0%, rgba(64,86,104,0) 70%),
+    radial-gradient(ellipse 50% 30% at 50% 8%, rgba(201,167,92,.09) 0%, rgba(201,167,92,0) 70%),
     var(--bg);
   color:var(--ink);
   font-family:'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   -webkit-font-smoothing:antialiased;
   display:flex;flex-direction:column;
 }
-.wrap{width:min(1120px,100%);margin:0 auto;padding:0 24px}
+.wrap{width:min(1160px,100%);margin:0 auto;padding:0 24px}
+.caps{font-family:'Cinzel',serif;font-weight:600;text-transform:uppercase}
 
-/* Hero */
-.hero{display:flex;flex-direction:column;align-items:center;text-align:center;padding:56px 0 40px}
-.emblem{width:clamp(190px,24vw,290px);height:auto;display:block;
-  filter:drop-shadow(0 0 34px rgba(201,167,92,.22)) drop-shadow(0 10px 26px rgba(0,0,0,.6))}
+/* Brand bar */
+.brand{display:flex;flex-direction:column;align-items:center;text-align:center;padding:30px 0 6px}
+.emblem{width:clamp(84px,9vw,120px);height:auto;display:block;
+  filter:drop-shadow(0 0 22px rgba(201,167,92,.22)) drop-shadow(0 8px 18px rgba(0,0,0,.6))}
 .wordmark{
-  margin:26px 0 0;
-  font-family:'Cinzel', 'Times New Roman', serif;font-weight:600;
-  font-size:clamp(44px,8.2vw,104px);
-  line-height:1;
-  letter-spacing:.16em;
-  padding-left:.16em; /* balance trailing letter-spacing */
+  margin:12px 0 0;
+  font-family:'Cinzel','Times New Roman',serif;font-weight:600;
+  font-size:clamp(34px,5.4vw,60px);line-height:1;
+  letter-spacing:.16em;padding-left:.16em;
   background:linear-gradient(180deg,#f6e8bf 0%,#dcc488 38%,#b8924c 62%,#e6d29a 100%);
   -webkit-background-clip:text;background-clip:text;color:transparent;
   filter:drop-shadow(0 2px 1px rgba(0,0,0,.7));
 }
-.divider{width:clamp(220px,30vw,360px);height:auto;margin:18px 0 0;display:block;opacity:.95}
-.soon{
-  margin:26px 0 0;
-  font-family:'Cinzel', serif;font-weight:600;
-  font-size:clamp(15px,1.7vw,20px);
-  letter-spacing:.52em;padding-left:.52em;
-  text-transform:uppercase;
-  color:var(--gold-bright);
+.divider{width:clamp(180px,22vw,280px);height:auto;margin:10px 0 0;display:block;opacity:.95}
+.soon{margin:12px 0 0;font-size:clamp(12px,1.3vw,15px);letter-spacing:.52em;padding-left:.52em;color:var(--gold-bright)}
+
+/* Liebe hero */
+.liebe{display:grid;grid-template-columns:1fr 1.05fr;align-items:center;gap:28px;padding:26px 0 30px}
+.liebe-copy{text-align:left}
+.kicker{margin:0;font-size:13px;letter-spacing:.42em;color:var(--muted)}
+.liebe-name{
+  margin:10px 0 0;
+  font-family:'Cinzel',serif;font-weight:600;
+  font-size:clamp(52px,8vw,104px);line-height:.95;
+  letter-spacing:.1em;
+  background:linear-gradient(180deg,#f4fbff 0%,#cfe6ee 45%,#8fc3d1 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 2px 2px rgba(0,0,0,.7));
 }
-.tagline{
-  margin:14px 0 0;
-  font-style:italic;font-weight:500;
-  font-size:clamp(22px,2.6vw,30px);
-  color:var(--ink);
-  letter-spacing:.02em;
-}
+.liebe-copy .lead{margin:22px 0 0;font-size:clamp(22px,2.3vw,30px);line-height:1.3;color:var(--ink)}
+.liebe-copy .sub{margin:10px 0 0;font-size:clamp(20px,2vw,26px);font-style:italic;line-height:1.3;color:var(--gold-bright)}
+.liebe-art{position:relative;margin:0}
+.liebe-art::before{content:"";position:absolute;inset:0 -6% -4%;pointer-events:none;
+  background:radial-gradient(closest-side at 50% 45%, rgba(150,210,225,.13) 0%, rgba(150,210,225,.05) 55%, rgba(150,210,225,0) 100%)}
+.liebe-art img{position:relative;display:block;width:100%;height:auto;
+  -webkit-mask-image:linear-gradient(180deg,#000 78%,transparent 100%);
+  mask-image:linear-gradient(180deg,#000 78%,transparent 100%)}
+
 .xbtn{
-  margin-top:34px;
+  margin-top:30px;
   display:inline-flex;align-items:center;gap:12px;
-  padding:15px 30px;
-  border-radius:999px;
+  padding:15px 30px;border-radius:999px;
   border:1px solid var(--gold);
   background:linear-gradient(180deg,rgba(201,167,92,.16),rgba(201,167,92,.05));
-  color:#f3e7c6;
-  text-decoration:none;
-  font-family:'Cinzel', serif;font-weight:600;
-  font-size:15px;letter-spacing:.14em;text-transform:uppercase;
-  box-shadow:0 0 0 1px rgba(0,0,0,.4), 0 10px 30px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,240,200,.18);
+  color:#f3e7c6;text-decoration:none;
+  font-family:'Cinzel',serif;font-weight:600;font-size:15px;letter-spacing:.14em;text-transform:uppercase;
+  box-shadow:0 0 0 1px rgba(0,0,0,.4),0 10px 30px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,240,200,.18);
   transition:background .2s ease, box-shadow .2s ease, transform .2s ease;
 }
 .xbtn svg{width:18px;height:18px;fill:currentColor;flex:none}
 .xbtn .handle{color:var(--gold-bright)}
-.xbtn:hover,.xbtn:focus-visible{background:linear-gradient(180deg,rgba(201,167,92,.30),rgba(201,167,92,.12));box-shadow:0 0 26px rgba(201,167,92,.28), 0 10px 30px rgba(0,0,0,.45);transform:translateY(-1px);outline:none}
+.xbtn:hover,.xbtn:focus-visible{background:linear-gradient(180deg,rgba(201,167,92,.30),rgba(201,167,92,.12));box-shadow:0 0 26px rgba(201,167,92,.28),0 10px 30px rgba(0,0,0,.45);transform:translateY(-1px);outline:none}
 
+/* Forms */
+.forms{padding:18px 0 44px}
+.sec-head{display:flex;align-items:center;gap:18px;justify-content:center;margin:0 0 10px}
+.sec-head::before,.sec-head::after{content:"";height:1px;flex:1;max-width:260px;background:linear-gradient(90deg,transparent,var(--line))}
+.sec-head::after{background:linear-gradient(90deg,var(--line),transparent)}
+.sec-head span{font-size:13px;letter-spacing:.42em;padding-left:.42em;color:var(--muted)}
+.forms-intro{margin:0 0 26px;text-align:center;font-size:clamp(19px,1.9vw,24px);font-style:italic;color:var(--ink)}
+.forms-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.form{
+  margin:0;position:relative;overflow:hidden;border-radius:10px;
+  border:1px solid rgba(201,167,92,.30);background:#0b0f15;
+  box-shadow:0 18px 40px rgba(0,0,0,.55);
+  aspect-ratio:3/4;
+}
+.form img{width:100%;height:100%;object-fit:cover;display:block}
+.form.swan img{object-position:50% 40%}
+.form.unbound img{object-position:50% 0%}
+.form.wl img{object-position:50% 0%}
+.form.gestalt img{object-position:50% 0%}
+.form figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  padding:54px 12px 16px;
+  background:linear-gradient(180deg,rgba(7,9,13,0) 0%,rgba(7,9,13,.88) 55%,rgba(7,9,13,.96) 100%);
+  text-align:center;
+}
+.form .step{display:block;font-family:'Cinzel',serif;font-weight:600;font-size:11px;letter-spacing:.34em;padding-left:.34em;text-transform:uppercase;color:var(--muted)}
+.form .tier{display:block;margin-top:6px;font-family:'Cinzel',serif;font-weight:600;font-size:clamp(17px,1.6vw,21px);letter-spacing:.18em;padding-left:.18em;text-transform:uppercase;color:var(--gold-bright)}
+.form .desc{display:block;margin-top:6px;font-size:18px;font-style:italic;color:var(--ink);line-height:1.2}
+
+/* Closing */
+.close{display:flex;flex-direction:column;align-items:center;text-align:center;padding:6px 0 50px}
+.tagline{margin:0;font-style:italic;font-weight:500;font-size:clamp(24px,3vw,34px);color:var(--ink);letter-spacing:.02em}
+.close .xbtn{margin-top:26px}
+
+@media (max-width:900px){
+  .forms-grid{grid-template-columns:repeat(2,1fr)}
+}
 @media (max-width:760px){
-  .hero{padding:40px 0 28px}
+  .brand{padding:22px 0 0}
+  .liebe{grid-template-columns:1fr;gap:6px;padding:22px 0 24px;text-align:center}
+  .liebe-copy{text-align:center;order:2}
+  .liebe-art{order:1;width:min(100%,420px);margin:0 auto}
   .xbtn{padding:14px 24px;font-size:14px}
+}
+@media (max-width:480px){
+  .forms-grid{gap:12px}
+  .form .desc{font-size:16px}
+  .form .tier{font-size:15px;letter-spacing:.12em;padding-left:.12em}
 }
 footer{margin-top:auto;border-top:1px solid rgba(201,167,92,.16);padding:22px 0 26px;text-align:center}
 footer p{margin:0;font-family:'Cinzel',serif;font-weight:600;font-size:12px;letter-spacing:.28em;padding-left:.28em;color:#8f866f}
+footer p.credit{margin:10px auto 0;max-width:520px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-style:italic;font-size:15px;letter-spacing:.02em;padding-left:0;line-height:1.35}
 </style>
 </head>
 <body>
 <main class="wrap">
-  <section class="hero" aria-labelledby="title">
-    <img class="emblem" src="emblem.webp" width="696" height="708" alt="Svanvord emblem: a knotwork swan and wolf forming a heart inside a golden serpent ring">
-    <h1 class="wordmark" id="title">Svanvord</h1>
-    <img class="divider" src="divider.webp" width="361" height="92" alt="">
-    <p class="soon">Coming soon</p>
-    <p class="tagline">Find your own tribe.</p>
-    <a class="xbtn" href="https://x.com/svanvord" target="_blank" rel="noopener noreferrer">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z"/></svg>
-      <span>Follow on X</span><span class="handle">@svanvord</span>
-    </a>
+  <header class="brand">
+    <img class="emblem" src="/emblem.webp" width="696" height="708" alt="Svanvord emblem: a knotwork swan and wolf forming a heart inside a golden serpent ring">
+    <h1 class="wordmark">Svanvord</h1>
+    <img class="divider" src="/divider.webp" width="361" height="92" alt="">
+    <p class="soon caps">Coming soon</p>
+  </header>
+
+  <section class="liebe" aria-labelledby="liebe-name">
+    <div class="liebe-copy">
+      <p class="kicker caps">Meet the lead</p>
+      <h2 class="liebe-name" id="liebe-name">Liebe</h2>
+      <p class="lead">A swan Echo and leader of the Hook and Lantern.</p>
+      <p class="sub">Her tribe stays together for love of kinship, not just to survive.</p>
+      <a class="xbtn" href="https://x.com/svanvord" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z"/></svg>
+        <span>Follow on X</span><span class="handle">@svanvord</span>
+      </a>
+    </div>
+    <figure class="liebe-art">
+      <img src="/liebe_hero_v3.webp" width="748" height="488" alt="Liebe in her Wyrdwoken form: teal and black hair, a white swan crown, blue ice-crack armor with feather mantles, a green claw mark on her cheek, and crystalline ice wings spread behind her.">
+    </figure>
   </section>
 
+  <section class="forms" aria-labelledby="forms-title">
+    <div class="sec-head"><span class="caps" id="forms-title">Her forms</span></div>
+    <p class="forms-intro">Echo, then Unbound, then Wyrdwoken, then Wyrdgestalt.</p>
+    <div class="forms-grid">
+      <figure class="form swan">
+        <img src="/liebe_echo_swan_v2.webp" width="720" height="960" loading="lazy" alt="Liebe in her Echo form: a teal and white swan with a black stripe down her neck, wings raised, gliding on a dark winter lake at night.">
+        <figcaption><span class="step">I</span><span class="tier">Echo</span><span class="desc">The swan.</span></figcaption>
+      </figure>
+      <figure class="form unbound">
+        <img src="/liebe_unbound_v2.webp" width="720" height="960" loading="lazy" alt="Liebe in her Unbound form: teal and black hair, a swan crown, teal ice-crack armor with white feather mantles, and a knotwork sleeve on her right arm, one hand on her katana.">
+        <figcaption><span class="step">II</span><span class="tier">Unbound</span><span class="desc">Human, with swan traits and black ink.</span></figcaption>
+      </figure>
+      <figure class="form wl">
+        <img src="/liebe_wyrdwoken_v5.webp" width="720" height="960" loading="lazy" alt="Liebe in her Wyrdwoken form, Winter Lake, seen from behind as she looks back over her shoulder: crystalline ice wings rise from her shoulder blades out of the frosted swan tattoo on her upper back, its body an infinity loop as she stands on dark still water among ice crystals, an ice-blue sword in hand.">
+        <figcaption><span class="step">III</span><span class="tier">Wyrdwoken</span><span class="desc">Winter Lake.</span></figcaption>
+      </figure>
+      <figure class="form gestalt">
+        <img src="/liebe_wyrdgestalt_v3.webp" width="720" height="960" loading="lazy" alt="Liebe in her Still Water form: in full ice armor she rises on ice floes above a dark lake, with wings of flowing water and a great swan of steam curving above her.">
+        <figcaption><span class="step">IV</span><span class="tier">Wyrdgestalt</span><span class="desc">Still Water, her true self.</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="close">
+    <p class="tagline">Find your own tribe.</p>
+  </section>
 </main>
-<footer><p>© 2026 Svanvord</p></footer>
+<footer><p>© 2026 Svanvord</p><p class="credit">Svanvord is Brandon Edwards's own story and world, made with AI-assisted tools.</p></footer>
 </body>
 </html>
